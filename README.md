@@ -43,7 +43,7 @@ flowchart TD
     K --> L["Groq API<br/>Answer generation"]
     L --> M["Answer + source metadata"]
 ```
-<img width="1052" height="2364" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/1ff94953-0ac3-45c3-ab21-e04ef50d0f4b" />
+
 
 ### RAG question-answering flow
 

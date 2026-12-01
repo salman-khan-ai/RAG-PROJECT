@@ -351,6 +351,11 @@ Potential next improvements:
 - Deployment configuration and production CORS settings.
 - Frontend screenshots and a demo walkthrough.
 
+### frontend
+
+<img width="1900" height="872" alt="Screenshot 2026-12-01 230115" src="https://github.com/user-attachments/assets/d2582a9a-6116-4425-a4a8-bedf43087a82" />
+
+
 ## License
 
 No license has been specified yet. Add a `LICENSE` file before presenting the repository as open source.

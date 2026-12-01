@@ -1,0 +1,23 @@
+[project]
+name = "rag-p1"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "alembic>=1.20.1",
+    "argon2-cffi>=25.1.0",
+    "email-validator>=2.3.0",
+    "fastapi>=0.161.1",
+    "google-genai>=3.6.1",
+    "groq>=1.7.0",
+    "langgraph>=1.2.24",
+    "pgvector>=0.5.1",
+    "psycopg>=3.3.6",
+    "pydantic>=2.14.1",
+    "pydantic-settings>=2.16.3",
+    "pyjwt>=2.15.1",
+    "pypdf>=7.1.1",
+    "python-multipart>=0.0.33",
+    "sentence-transformers>=6.3.0",
+    "sqlalchemy>=2.1.6",
+    "uvicorn[standard]>=0.54.0",
+]
